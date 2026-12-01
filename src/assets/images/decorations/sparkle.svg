@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="sparkle" x1="22" y1="21" x2="104" y2="106" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE7A3"/>
+      <stop offset=".55" stop-color="#F2B84B"/>
+      <stop offset="1" stop-color="#E9789D"/>
+    </linearGradient>
+  </defs>
+  <path d="M64 8c5 31 13 44 56 56-43 12-51 25-56 56C59 89 51 76 8 64 51 52 59 39 64 8Z" fill="url(#sparkle)"/>
+  <path d="M104 10c2 11 5 15 17 18-12 3-15 7-17 18-2-11-5-15-17-18 12-3 15-7 17-18ZM24 88c2 9 4 12 14 14-10 2-12 5-14 14-2-9-4-12-14-14 10-2 12-5 14-14Z" fill="#F7B9CD"/>
+  <circle cx="103" cy="91" r="4" fill="#AD3F68" fill-opacity=".72"/>
+</svg>

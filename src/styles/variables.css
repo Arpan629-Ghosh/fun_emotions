@@ -1,0 +1,28 @@
+
+:root {
+  font-family: "Inter", sans-serif;
+
+  color-scheme: light;
+
+  --color-cream: #fff1ed;
+  --color-blush: #f3cada;
+  --color-rose: #e995ad;
+  --color-wine: #ad3f68;
+  --color-berry: #6a304a;
+
+  --color-text: #4f3342;
+  --color-muted: #856777;
+  --color-white: #ffffff;
+
+  --font-heading: Georgia, "Times New Roman", serif;
+
+  --shadow-soft:
+    0 15px 45px rgba(150, 75, 105, 0.15);
+
+  --shadow-card:
+    0 20px 55px rgba(150, 75, 105, 0.19);
+
+  --radius-card: 28px;
+
+  --container-width: 1180px;
+}
