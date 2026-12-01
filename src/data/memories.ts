@@ -35,7 +35,7 @@ export const memories: Memory[] = [
   {
     id: "memory-06",
     title: "Forever A Favourite",
-    description: "One of those moments I want to keep forever.",
+    description: "The photo which feels the long distance even closer.",
     image: "",
   },
   {
