@@ -51,7 +51,25 @@ function Navbar() {
               <a
                 key={item.href}
                 href={item.href}
-                onClick={closeMenu}
+                onClick={(event) => {
+                  event.preventDefault();
+                  closeMenu();
+
+                  if (window.location.hash !== item.href) {
+                    window.history.pushState(null, "", item.href);
+                  }
+
+                  window.requestAnimationFrame(() => {
+                    window.requestAnimationFrame(() => {
+                      document
+                        .getElementById(item.href.slice(1))
+                        ?.scrollIntoView({
+                          behavior: "smooth",
+                          block: "start",
+                        });
+                    });
+                  });
+                }}
               >
                 {item.label}
               </a>
